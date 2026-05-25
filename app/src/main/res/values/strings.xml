@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">LR6.2</string>
+
+    <string name="default_web_client_id">646844258629-ua0o3dk51esc4efbopkovc7048kk7443.apps.googleusercontent.com</string>
+
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>UAH</item>
+        <item>GBP</item>
+        <item>PLN</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string-array name="cryptos">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>USDT</item>
+    </string-array>
+
+</resources>

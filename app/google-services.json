@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "831700113144",
+    "project_id": "workit-c285a",
+    "storage_bucket": "workit-c285a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831700113144:android:33950c757df876065f0d0d",
+        "android_client_info": {
+          "package_name": "com.example.lr62Test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "831700113144-uuojrgv1oosrnqn1fltso2gqtjfe9ba0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lr62Test",
+            "certificate_hash": "18588f89a88f2654525d55660193af23b9b84d50"
+          }
+        },
+        {
+          "client_id": "831700113144-uhhg5hlpce5m74o0n822np0vlrr9gj41.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6m1DEdio_7uilNdPy9jkyGzxosG3yssM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "831700113144-uhhg5hlpce5m74o0n822np0vlrr9gj41.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
